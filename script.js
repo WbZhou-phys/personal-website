@@ -46,7 +46,7 @@ const translations = {
     "research.field": "Gravity & field theory",
     "research.projectTitle": "Scalar–tensor theories without scalar degrees of freedom",
     "research.projectBody":
-      "Under the supervision of Prof. Xian Gao, I am studying a class of non-minimally coupled modified gravity theories, searching for solutions with no propagating scalar mode and examining their cosmological and astrophysical implications.",
+      "Under the supervision of Prof. Xian Gao, I studied Spatial Covariant Gravity (SCG) theories, searching for the conditions of propagating at just two tensor degrees of freedom.",
     "research.advisorLabel": "Advisor",
     "research.advisor": "Prof. Xian Gao",
     "research.institutionLabel": "Institution",
@@ -268,7 +268,7 @@ const translations = {
     "research.field": "引力与场论",
     "research.projectTitle": "无标量自由度的标量—张量理论",
     "research.projectBody":
-      "在导师高显教授的指导下，我研究一类具有非最小耦合的修正引力理论，探索不存在标量传播模式的特殊解，并分析其宇宙学与天体物理意义。",
+      "在导师高显教授的指导下，我研究空间协变引力（Spatial Covariant Gravity, SCG）理论，探索其只传播两个张量自由度的成立条件。",
     "research.advisorLabel": "导师",
     "research.advisor": "高显 教授",
     "research.institutionLabel": "所在单位",

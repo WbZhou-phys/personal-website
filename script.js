@@ -42,7 +42,7 @@ const translations = {
     "about.interest4": "Quantum field theory",
     "research.eyebrow": "Current questions",
     "research.title": "Research, one derivation <em>at a time.</em>",
-    "research.status": "Current research",
+    "research.status": "Jan 2026 — Dec 2026",
     "research.field": "Gravity & field theory",
     "research.projectTitle": "Scalar–tensor theories without scalar degrees of freedom",
     "research.projectBody":
@@ -264,7 +264,7 @@ const translations = {
     "about.interest4": "量子场论",
     "research.eyebrow": "正在追问",
     "research.title": "科研，从一个又一个<em>推导</em>开始。",
-    "research.status": "在研课题",
+    "research.status": "2026.01 — 2026.12",
     "research.field": "引力与场论",
     "research.projectTitle": "无标量自由度的标量—张量理论",
     "research.projectBody":
